@@ -1,0 +1,30 @@
+{
+  "name": "scheme-eligibility-checker-backend",
+  "version": "1.0.0",
+  "description": "Backend for the Scheme Eligibility Checker (PM-KISAN, SC Scholarship, Ayushman Bharat)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node seed/seedSchemes.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "tesseract.js": "^5.1.0",
+    "pdf-parse": "^1.1.1",
+    "pdf-to-img": "^4.2.0",
+    "jimp": "^0.22.12",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
